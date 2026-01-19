@@ -1,0 +1,22 @@
+{
+    "Group": "Lymox",
+    "Name": "Testing",
+    "Version": "0.0.2",
+    "Description": "Plugin fuers Grundlegende Lernen von Hytale Coding",
+    "Authors": [
+        {
+            "Name": "Maaxxs"
+        }
+    ],
+    "Website": "lymox.net",
+    "ServerVersion": "*",
+    "Dependencies": {
+        
+    },
+    "OptionalDependencies": {
+        
+    },
+    "DisabledByDefault": false,
+    "Main": "net.lymox.plugin.TestPlugin",
+    "IncludesAssetPack": true
+}

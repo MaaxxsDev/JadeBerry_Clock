@@ -1,0 +1,48 @@
+@LogoTex = PatchStyle(TexturePath: "MyLogo.png");
+
+Group {
+    LayoutMode: Top;
+    Anchor: (Top: 60, Right: 20, Width: 250);
+
+    Group {
+        Anchor: (Width: 250, Height: 300);
+        Padding: (Horizontal: 20, Vertical: 10);
+
+        Group #Logo {
+                Anchor: (Width: 400, Height: 300);
+                Background: @LogoTex;
+            }
+
+    }
+
+    Group {
+        Background: #cffb2b(0.2);
+        Anchor: (Width: 250, Height: 80);
+        Padding: (Horizontal: 20, Vertical: 10);
+
+        Label #OnlineCount {
+            Style: (FontSize: 32, Alignment: Center);
+            Text: "Online: ???";
+        }
+    }
+
+    Group {
+        Background: #2dc831(0.2);
+        Anchor: (Width: 250, Height: 90);
+        Padding: (Horizontal: 20, Vertical: 10);
+        Group {
+            LayoutMode: Top;
+            Label #OnlineSinceTitle {
+                        Style: (FontSize: 32, Alignment: Center);
+                        Text: "Online seit";
+                    }
+        }
+        Group {
+            Anchor: (Top: 50);
+            Label #OnlineSince {
+                        Style: (FontSize: 22, Alignment: Center);
+                        Text: "??? Sekunden";
+                    }
+        }
+    }
+}
