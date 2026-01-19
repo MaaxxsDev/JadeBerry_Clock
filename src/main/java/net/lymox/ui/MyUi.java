@@ -21,7 +21,7 @@ public class MyUi  extends CustomUIHud {
     @Override
     protected void build(@Nonnull UICommandBuilder uiCommandBuilder) {
         uiCommandBuilder.append("Hud/MyUI.ui");
-        uiCommandBuilder.set("#OnlineCount.TextSpans", Message.raw("Spieler: " + Universe.get().getPlayers().size()));
+        uiCommandBuilder.set("#OnlineCount.TextSpans", Message.raw("" + Universe.get().getPlayers().size()));
     }
 
     public void setPlayTime(String label){
@@ -32,7 +32,7 @@ public class MyUi  extends CustomUIHud {
 
     public void updatePlayers(){
         UICommandBuilder uiCommandBuilder = new UICommandBuilder();
-        uiCommandBuilder.set("#OnlineCount.TextSpans", Message.raw("Spieler: " + Universe.get().getPlayers().size()));
+        uiCommandBuilder.set("#OnlineCount.TextSpans", Message.raw("" + Universe.get().getPlayers().size()));
         update(false, uiCommandBuilder);
     }
 }

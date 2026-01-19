@@ -50,7 +50,20 @@ public class JoinEvent{
                         integer.incrementAndGet();
                         if(TestPlugin.myUiMap.containsKey(playerRef)){
                             MyUi myUi = TestPlugin.myUiMap.get(playerRef);
-                            myUi.setPlayTime(integer.get() + " Sekunden");
+                            int seconds = integer.get();
+                            int minutes = 0;
+
+                            while(seconds >= 60){
+                                minutes++;
+                                seconds-=60;
+                            }
+
+                            if(minutes == 0){
+                                myUi.setPlayTime(seconds + "s");
+                            }else {
+                                myUi.setPlayTime(minutes+ "m " + ((seconds>0)?" "+ seconds+"s":""));
+                            }
+
                         }
                     },
                     1, 1, TimeUnit.SECONDS

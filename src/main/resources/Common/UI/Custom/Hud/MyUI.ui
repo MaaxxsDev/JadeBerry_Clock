@@ -1,48 +1,111 @@
-@LogoTex = PatchStyle(TexturePath: "MyLogo.png");
+@LogoTex = PatchStyle(TexturePath: "AvalionLogo.png");
+@UserTex = PatchStyle(TexturePath: "user.png");
+@GuildTex = PatchStyle(TexturePath: "gilde.png");
+@TimeTex = PatchStyle(TexturePath: "stoppuhr.png");
+@BackgroundTex = PatchStyle(TexturePath: "background.png");
 
 Group {
     LayoutMode: Top;
-    Anchor: (Top: 60, Right: 20, Width: 250);
+    Anchor: (Top: 200, Right: 20, Width: 250);
 
     Group {
-        Anchor: (Width: 250, Height: 300);
-        Padding: (Horizontal: 20, Vertical: 10);
+        Anchor: (Width: 250, Height: 170);
+        Padding: (Horizontal: 20, Vertical: 10, Bottom: 40);
 
         Group #Logo {
-                Anchor: (Width: 400, Height: 300);
+                Anchor: (Width: 250, Height: 200);
                 Background: @LogoTex;
             }
 
     }
 
     Group {
-        Background: #cffb2b(0.2);
-        Anchor: (Width: 250, Height: 80);
-        Padding: (Horizontal: 20, Vertical: 10);
-
-        Label #OnlineCount {
-            Style: (FontSize: 32, Alignment: Center);
-            Text: "Online: ???";
-        }
-    }
-
-    Group {
-        Background: #2dc831(0.2);
-        Anchor: (Width: 250, Height: 90);
-        Padding: (Horizontal: 20, Vertical: 10);
-        Group {
+            Background: @BackgroundTex;
             LayoutMode: Top;
-            Label #OnlineSinceTitle {
-                        Style: (FontSize: 32, Alignment: Center);
-                        Text: "Online seit";
-                    }
-        }
+
         Group {
-            Anchor: (Top: 50);
-            Label #OnlineSince {
-                        Style: (FontSize: 22, Alignment: Center);
-                        Text: "??? Sekunden";
+            Padding: (Top: 25);
+            LayoutMode: Top;
+            Label #OnlineCountLabel {
+                    Padding: (Bottom: -10);
+                    Style: (FontSize: 27,
+                            Alignment: Center,
+                            RenderBold: true,
+                            TextColor: #F2E6C9);
+                    Text: "Mitspieler";
+                }
+            Group {
+                Background: #af2300(0.2);
+                Anchor: (Width: 250, Height: 80);
+                LayoutMode: Center;
+
+                Group #Logo {
+                        Anchor: (Width: 55, Height: 55);
+                        Background: @UserTex;
                     }
+                Group { Anchor: (Width: 20); }
+                Label #OnlineCount {
+                    Style: (FontSize: 29, Alignment: Center, TextColor: #F2E6C9);
+                    Text: "???";
+                }
+            }
         }
+
+        Group {
+                    Padding: (Top: 20);
+                    LayoutMode: Top;
+                    Label #OnlineCountLabel {
+                            Padding: (Bottom: -10);
+                            Style: (FontSize: 27,
+                                    Alignment: Center,
+                                    RenderBold: true,
+                                    TextColor: #F2E6C9);
+                            Text: "Gilde";
+                        }
+                    Group {
+                        Background: #af2300(0.2);
+                        Anchor: (Width: 250, Height: 80);
+                        LayoutMode: Center;
+
+                        Group #Logo {
+                                Anchor: (Width: 55, Height: 55);
+                                Background: @GuildTex;
+                            }
+                        Group { Anchor: (Width: 20); }
+                        Label #GuildName {
+                            Style: (FontSize: 29, Alignment: Center, TextColor: #F2E6C9);
+                            Text: "Soon...";
+                        }
+                    }
+                }
+
+        Group {
+                    Padding: (Top: 20, Bottom: 20);
+                    LayoutMode: Top;
+                    Label #OnlineCountLabel {
+                            Padding: (Bottom: -10);
+                            Style: (FontSize: 27,
+                                    Alignment: Center,
+                                    RenderBold: true,
+                                    TextColor: #F2E6C9);
+                            Text: "Spielzeit";
+                        }
+                    Group {
+                        Background: #af2300(0.2);
+                        Anchor: (Width: 250, Height: 80);
+                        LayoutMode: Center;
+
+                        Group #Logo {
+                                Anchor: (Width: 55, Height: 55);
+                                Background: @TimeTex;
+                            }
+                        Group { Anchor: (Width: 20); }
+                        Label #OnlineSince {
+                            Style: (FontSize: 29, Alignment: Center, TextColor: #F2E6C9);
+                            Text: "???";
+                        }
+                    }
+                }
+
     }
 }
