@@ -1,22 +1,16 @@
 {
-    "Group": "Lymox",
-    "Name": "Testing",
-    "Version": "0.0.2",
-    "Description": "Plugin fuers Grundlegende Lernen von Hytale Coding",
+    "Group": "JadeBerry",
+    "Name": "Clock",
+    "Version": "0.0.1",
+    "Description": "Uhrzeit Plugin von JadeBerry.net",
     "Authors": [
         {
             "Name": "Maaxxs"
         }
     ],
-    "Website": "lymox.net",
+    "Website": "jadeberry.net",
     "ServerVersion": "*",
-    "Dependencies": {
-        
-    },
-    "OptionalDependencies": {
-        
-    },
     "DisabledByDefault": false,
-    "Main": "net.lymox.plugin.TestPlugin",
+    "Main": "net.jadeberry.plugin.ClockPlugin",
     "IncludesAssetPack": true
 }
