@@ -1,17 +1,19 @@
 @TimeTex = PatchStyle(TexturePath: "stoppuhr.png");
 
-Group {
-    Background: #af2300(0.2);
-    Anchor: (Width: 250, Height: 80);
-    LayoutMode: Right;
 
-    Group #Logo {
+    Group {
+        Anchor: (Top: 20, Right: 20, Width: 100, Height: 30);
+        LayoutMode: Right;
+
+        Label #Time {
+            Style: (FontSize: 29, Alignment: Center, TextColor: #F2E6C9);
+            Text: "Loading...";
+        }
+
+        Group { Anchor: (Width: 20); }
+
+        Group #Logo {
             Anchor: (Width: 55, Height: 55);
             Background: @TimeTex;
         }
-    Group { Anchor: (Width: 20); }
-    Label #Time {
-        Style: (FontSize: 29, Alignment: Center, TextColor: #F2E6C9);
-        Text: "???";
     }
-}
